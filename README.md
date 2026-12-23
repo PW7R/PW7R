@@ -7,7 +7,7 @@
   <a href="https://github.com/PW7R/Habits-ios"><img src="assets/habits.png" alt="Habits: local-first check-ins, live streaks, and full-year heatmaps" width="49%" /></a>
 </p>
 
-<sub>app source code is private. ios repos above are visual showcases.</sub>
+
 
 <p align="center">
   <a href="https://meesh.dev/">meesh.dev</a> · <a href="https://x.com/MeshThought">x</a> · <a href="mailto:hello@meesh.dev">hello@meesh.dev</a>
