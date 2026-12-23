@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Mesh: I build AI systems and products around them" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://www.userased.xyz/"><img src="assets/rased.png" alt="Rased: Arabic chat moderation for Twitch and Kick" width="49%" /></a>
+  <a href="https://www.userased.xyz/"><img src="assets/rased.gif" alt="Rased: Arabic chat moderation for Twitch and Kick" width="49%" /></a>
   <a href="https://github.com/PW7R/Previa-ios"><img src="assets/previa.png" alt="Previa: recovery, sleep stages, offline training, and on-device coach" width="49%" /></a>
 </p>
 <p align="center">
