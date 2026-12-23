@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Mesh" width="100%" />
+  <img src="assets/banner.png" alt="Mesh: I build AI systems and products around them" width="100%" />
 </p>
-
-building real-time ai systems and native ios apps.
 
 <p align="center">
   <a href="https://www.userased.xyz/"><img src="assets/rased.png" alt="Rased: Arabic chat moderation for Twitch and Kick" width="49%" /></a>
